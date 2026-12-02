@@ -1,0 +1,12 @@
+.gradle/
+build/
+local.properties
+*.apk
+*.keystore
+*.jks
+.idea/
+*.iml
+
+# локальные заметки и отладочные инструменты
+memory/
+app/src/debug/

@@ -1,0 +1,15 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'ru.guddion.rovno'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'ru.guddion.rovno'
+        minSdk 28
+        targetSdk 30
+        versionCode 4
+        versionName '1.3'
+    }
+    buildTypes { release { signingConfig signingConfigs.debug } }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    lint { checkReleaseBuilds false }
+}
